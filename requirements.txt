@@ -1,0 +1,7 @@
+PyQt5==5.15.9
+plyer==2.1.0
+schedule==1.2.0
+peewee==3.16.3
+darkdetect==0.8.0
+pyqtgraph==0.13.3
+pyinstaller>=6.10.0
